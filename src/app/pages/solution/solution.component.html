@@ -1,0 +1,103 @@
+<div class="container">
+  <!-- Hero бөлімі -->
+  <div class="solution-hero">
+    <h1 class="section-title">🚀 Біздің шешім</h1>
+    <p class="hero-subtitle">Киберқауіпсіздік - біздің басты басымдылығымыз</p>
+  </div>
+
+  <!-- Негізгі шешімдер торы -->
+  <div class="solutions-grid">
+    <div class="solution-card" *ngFor="let solution of mainSolutions" 
+         [style.border-bottom-color]="solution.color"
+         (click)="showDetails(solution)">
+      <div class="card-icon" [style.background]="solution.color + '20'">
+        <span>{{ solution.icon }}</span>
+      </div>
+      <h3>{{ solution.title }}</h3>
+      <p>{{ solution.description }}</p>
+      <div class="feature-list">
+        <span class="feature" *ngFor="let feature of solution.features.slice(0,2)">
+          ✓ {{ feature }}
+        </span>
+      </div>
+      <button class="details-btn">Толығырақ →</button>
+    </div>
+  </div>
+
+  
+
+  <!-- Жұмыс процесі -->
+  <div class="process-section">
+    <h2 class="section-subtitle">⚡ Қалай жұмыс істейді?</h2>
+    <div class="process-timeline">
+      <div class="process-step" *ngFor="let step of workProcess; let i = index">
+        <div class="step-number">{{ step.step }}</div>
+        <div class="step-content">
+          <div class="step-icon">{{ step.icon }}</div>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.description }}</p>
+        </div>
+        <div class="step-line" *ngIf="i < workProcess.length - 1"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Артықшылықтар -->
+  <div class="advantages-section">
+    <h2 class="section-subtitle">✨ Неліктен біз?</h2>
+    <div class="advantages-grid">
+      <div class="advantage-card" *ngFor="let adv of advantages">
+        <div class="advantage-icon">{{ adv.icon }}</div>
+        <h3>{{ adv.title }}</h3>
+        <p>{{ adv.description }}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Технологиялар -->
+  <div class="tech-section">
+    <h2 class="section-subtitle">🛠️ Қолданылатын технологиялар</h2>
+    <div class="tech-grid">
+      <div class="tech-card" *ngFor="let tech of technologies">
+        <div class="tech-icon">{{ tech.icon }}</div>
+        <div class="tech-info">
+          <h4>{{ tech.name }}</h4>
+          <p>{{ tech.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA бөлімі -->
+<div class="cta-section">
+  <div class="cta-content">
+    <div class="cta-icon">🛡️</div>
+    <h2>Бүгін бастаңыз!</h2>
+    <p>Сіздің бизнесіңізді киберқауіптерден қорғауды бастайық</p>
+    <div class="cta-buttons">
+      <button class="btn-primary" (click)="goToServices()">🚀 Тегін тексеру</button>
+      <button class="btn-secondary" (click)="goToCourses()">📚 Оқыту курстары</button>
+    </div>
+  </div>
+</div>
+
+<!-- Модальды терезе -->
+<div class="solution-modal" *ngIf="selectedSolution" (click)="closeDetails()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="modal-close" (click)="closeDetails()">✖</button>
+    <div class="modal-icon" [style.background]="selectedSolution.color + '20'">
+      {{ selectedSolution.icon }}
+    </div>
+    <h2>{{ selectedSolution.title }}</h2>
+    <p class="modal-description">{{ selectedSolution.description }}</p>
+    
+    <div class="modal-features">
+      <h3>Қызмет мүмкіндіктері:</h3>
+      <ul>
+        <li *ngFor="let feature of selectedSolution.features">✓ {{ feature }}</li>
+      </ul>
+    </div>
+    
+    <button class="btn-primary" routerLink="/services" (click)="closeDetails()">Қызметті бастау</button>
+  </div>
+</div>

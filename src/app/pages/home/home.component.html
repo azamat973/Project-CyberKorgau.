@@ -1,0 +1,41 @@
+<div class="hero">
+  <div class="hero-content">
+    <div class="logo">
+      <!-- Интернеттен логотип суреті -->
+      <img src="https://img.freepik.com/free-photo/cybersecurity-shield-digital-protection-concept_23-2151998473.jpg" 
+           alt="КиберҚорғау логотипі" 
+           style="width: 30px; height: 30px; border-radius: 6px; object-fit: cover;"
+           class="logo-image">
+      <span>Cyber<span class="logo-highlight">Korgau</span></span>
+    </div>
+    <h1>CyberKorgau — сіздің цифрлық қауіпсіздігіңіздің қалқаны!</h1>
+    <p>Жыл сайын кибершабуылдар әлемге 10,5 трлн доллар зиян келтіреді. Қазақстандағы шағын бизнес осы қауіптің ең үлкен құрбаны. Біз тегін құралдар, AI-қауіп анықтау және симуляциялық оқыту арқылы сізді қорғаймыз.</p>
+    <button class="btn-primary" (click)="startTest()">🚀 Тегін тексеру бастау</button>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="section-title">Неліктен біз?</h2>
+  <div class="cards-grid">
+    <!-- AI Қорғаныс карточкасы - Шешім бетіне өтеді -->
+    <div class="card" (click)="goToAICybersecurity()">
+      <div class="card-icon">🤖</div>
+      <h3>AI Қорғаныс</h3>
+      <p>Жасанды интеллект көмегімен қауіптерді ерте анықтау</p>
+    </div>
+    
+    <!-- Статистика карточкасы - Проблема бетіне өтеді -->
+    <div class="card" (click)="goToStatistics()">
+      <div class="card-icon">📊</div>
+      <h3>Статистика</h3>
+      <p>Нақты уақыттағы киберқауіптер мониторингі</p>
+    </div>
+    
+    <!-- Тегін оқыту карточкасы - Оқыту курстары бетіне өтеді -->
+    <div class="card" (click)="goToFreeCourses()">
+      <div class="card-icon">🎓</div>
+      <h3>Тегін оқыту</h3>
+      <p>Сертификаттармен расталған курстар</p>
+    </div>
+  </div>
+</div>

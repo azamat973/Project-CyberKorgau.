@@ -1,0 +1,84 @@
+<div class="profile-container">
+  <div class="profile-card">
+    <div class="profile-header">
+      <div class="profile-avatar">🛡️</div>
+      <h1>Менің профилім</h1>
+      <p>Акаунт ақпаратыңызды басқарыңыз</p>
+    </div>
+    
+    <div *ngIf="message" class="message" [class.success]="messageType === 'success'" [class.error]="messageType === 'error'">
+      {{ message }}
+    </div>
+    
+    <!-- Профиль ақпараты -->
+    <div class="profile-info">
+      <h2>👤 Жеке ақпарат</h2>
+      <div class="info-row" *ngIf="!editMode">
+        <div class="info-label">Аты-жөні:</div>
+        <div class="info-value">{{ user?.name }}</div>
+      </div>
+      <div class="info-row" *ngIf="!editMode">
+        <div class="info-label">Email:</div>
+        <div class="info-value">{{ user?.email }}</div>
+      </div>
+      <div class="info-row" *ngIf="!editMode">
+        <div class="info-label">Тіркелген күні:</div>
+        <div class="info-value">{{ user?.createdAt | date:'dd.MM.yyyy' }}</div>
+      </div>
+      
+      <!-- Өңдеу режимі -->
+      <div *ngIf="editMode">
+        <div class="form-group">
+          <label>Толық аты-жөні</label>
+          <input type="text" [(ngModel)]="newName" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Email мекенжайы</label>
+          <input type="email" [(ngModel)]="newEmail" class="form-input">
+        </div>
+        <div class="edit-buttons">
+          <button class="btn-save" (click)="updateProfile()">💾 Сақтау</button>
+          <button class="btn-cancel" (click)="toggleEditMode()">❌ Болдырмау</button>
+        </div>
+      </div>
+      
+      <button *ngIf="!editMode" class="btn-edit" (click)="toggleEditMode()">✏️ Профильді өңдеу</button>
+    </div>
+    
+    <!-- Құпия сөзді өзгерту -->
+    <div class="password-section">
+      <h2>🔒 Құпия сөзді өзгерту</h2>
+      <div class="form-group">
+        <label>Ескі құпия сөз</label>
+        <input type="password" [(ngModel)]="oldPassword" class="form-input" placeholder="Ескі құпия сөзіңіз">
+      </div>
+      <div class="form-group">
+        <label>Жаңа құпия сөз</label>
+        <input type="password" [(ngModel)]="newPassword" class="form-input" placeholder="Жаңа құпия сөз">
+      </div>
+      <div class="form-group">
+        <label>Жаңа құпия сөзді қайталаңыз</label>
+        <input type="password" [(ngModel)]="confirmNewPassword" class="form-input" placeholder="Жаңа құпия сөзді қайта енгізіңіз">
+      </div>
+      <button class="btn-change-password" (click)="changePassword()">🔄 Құпия сөзді өзгерту</button>
+    </div>
+    
+    <!-- Статистика -->
+    <div class="stats-section">
+      <h2>📊 Менің статистикам</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-value">{{ user?.scans?.length || 0 }}</div>
+          <div class="stat-label">Сканерлеу</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">{{ user?.enrolledCourses?.length || 0 }}</div>
+          <div class="stat-label">Оқыту курстары</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Шығу батырмасы -->
+    <button class="btn-logout" (click)="logout()">🚪 Шығу</button>
+  </div>
+</div>

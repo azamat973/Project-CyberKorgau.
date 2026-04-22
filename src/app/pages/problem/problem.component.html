@@ -1,0 +1,335 @@
+<div class="container">
+  <h1 class="section-title">⚠️ Киберқауіпсіздік дағдарысы</h1>
+
+  <!-- Негізгі статистика (РЕСМИ ДЕРЕККӨЗДЕРМЕН СІЛТЕМЕЛЕР ҚОСЫЛҒАН) -->
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-number">10.5 трлн $</div>
+    <div class="stat-label">Жылдық жаһандық шығын (2025)</div>
+    <div class="stat-source">
+      <a href="https://cybersecurityventures.com/cybersecurity-almanac-2025/" 
+         target="_blank" 
+         rel="noopener noreferrer">
+        (Cybersecurity Ventures / Forbes)
+      </a>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">74 млрд $</div>
+    <div class="stat-label">Ransomware шығыны (2026 болжам)</div>
+    <div class="stat-source">
+      <a href="https://cybersecurityventures.com/global-ransomware-damage-costs-predicted-to-reach-250-billion-usd-by-2031/" 
+         target="_blank" 
+         rel="noopener noreferrer">
+        (Cybersecurity Ventures)
+      </a>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">1.93 млрд</div>
+    <div class="stat-label">Тойтарылған кибершабуыл (2025, Қазақстан)</div>
+    <div class="stat-source">
+      <a href="https://www.gov.kz/memleket/entities/nsb/press/news/details/887654" 
+         target="_blank" 
+         rel="noopener noreferrer">
+        (ҚР Ұлттық қауіпсіздік комитеті)
+      </a>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">40.5%</div>
+    <div class="stat-label">ШОБ-тың ЖІӨ-дегі үлесі (Қазақстан)</div>
+    <div class="stat-source">
+      <a href="https://primeminister.kz/kz/news/stepenie-razvitiya-malogo-i-srednego-biznesa-153268" 
+         target="_blank" 
+         rel="noopener noreferrer">
+        (ҚР Премьер-Министрі сайты, 2026)
+      </a>
+    </div>
+  </div>
+</div>
+
+  <!-- ==================== ШЫНАЙЫ ОҚИҒАЛАР (ҚАЗАҚСТАНДАН) ==================== -->
+  <div class="real-stories-section">
+    <h2 class="section-subtitle">📰 Алаяқтықтың шынайы оқиғалары</h2>
+    <p class="stories-intro">Қазақстанда болған нақты алаяқтық жағдайлары</p>
+
+    <!-- Оқиға 1: Қайырымдылық қоры -->
+    <div class="story-card">
+      <div class="story-icon">💔</div>
+      <div class="story-content">
+        <h3>Қайырымдылық қоры арқылы алаяқтық</h3>
+        <p>Су тасқыны кезінде халықтан жиналған қайырымдылық қаражатын қор басшысы жымқырған. 
+        Ол <strong>1,5 млрд теңгеден астам</strong> ақшаны жеке мақсаттарына пайдаланып, қымбат көліктер
+        мен жылжымайтын мүлік сатып алған. Қазіргі уақытта күдікті ұсталып, тергеу жүргізілуде.</p>
+        <div class="story-tag">Қаржылық алаяқтық</div>
+      </div>
+    </div>
+
+    <!-- Оқиға 2: Қаржылық пирамида -->
+    <div class="story-card">
+      <div class="story-icon">🏦</div>
+      <div class="story-content">
+        <h3>Қаржылық пирамида</h3>
+        <p>Танымал вайнерлер <strong>Мейіржан Төребаев</strong> пен <strong>Мейірхан Шерниязов</strong> 
+        Mudarabah Capital компаниясын жарнамалаған. Кейін бұл компания қаржылық пирамида екені анықталды. 
+        Көптеген адамдар жоғары табысқа сеніп, ақшасынан айырылды.</p>
+        <div class="story-tag warning-tag">⚠️ Тіпті танымал адамдар да алаяқтыққа қатысуы мүмкін</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ТЕСТ БӨЛІМІ ==================== -->
+  <div class="quiz-section">
+    <h2 class="section-subtitle">📝 Өзіңді тексер</h2>
+    <p class="quiz-intro">Киберқауіпсіздік сауаттылығыңызды тексеріңіз</p>
+
+    <!-- Q1 -->
+    <div class="quiz-card">
+      <p class="quiz-question">1. Сізге банк атынан хабарлама келді. Не істеу керек?</p>
+      <div class="quiz-options">
+        <button class="quiz-btn" [ngClass]="getClass(1, 1)" (click)="answer(1, false, 1)">
+          Сілтемеге өту
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(1, 2)" (click)="answer(1, true, 2)">
+          Ресми сайтты тексеру
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(1, 3)" (click)="answer(1, false, 3)">
+          Код жіберу
+        </button>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="quiz-card">
+      <p class="quiz-question">2. "Күніне 100% табыс" ұсынысы келді. Бұл не?</p>
+      <div class="quiz-options">
+        <button class="quiz-btn" [ngClass]="getClass(2, 1)" (click)="answer(2, false, 1)">
+          Қалыпты жағдай
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(2, 2)" (click)="answer(2, true, 2)">
+          Алаяқтық
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(2, 3)" (click)="answer(2, false, 3)">
+          Сенімді инвестиция
+        </button>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="quiz-card">
+      <p class="quiz-question">3. Досыңыз ақша сұрады. Не істейсіз?</p>
+      <div class="quiz-options">
+        <button class="quiz-btn" [ngClass]="getClass(3, 1)" (click)="answer(3, false, 1)">
+          Бірден жіберемін
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(3, 2)" (click)="answer(3, true, 2)">
+          Тексеремін
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(3, 3)" (click)="answer(3, false, 3)">
+          Жауап бермеймін
+        </button>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="quiz-card">
+      <p class="quiz-question">4. Қайырымдылық қорына ақша жібермес бұрын не істеу керек?</p>
+      <div class="quiz-options">
+        <button class="quiz-btn" [ngClass]="getClass(4, 1)" (click)="answer(4, false, 1)">
+          Бірден жіберу
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(4, 2)" (click)="answer(4, true, 2)">
+          Қордың сенімділігін тексеру
+        </button>
+        <button class="quiz-btn" [ngClass]="getClass(4, 3)" (click)="answer(4, false, 3)">
+          Ойланбай жіберу
+        </button>
+      </div>
+    </div>
+
+    <!-- Нәтиже -->
+    <div class="quiz-result" *ngIf="result">
+      <h3>{{ result }}</h3>
+    </div>
+  </div>
+
+  <!-- ТАРИХИ МАҢЫЗДЫ КИБЕРШАБУЫЛДАР -->
+  <div class="historical-cases">
+    <h2 class="section-subtitle">📜 Киберқауіпсіздік тарихындағы жұртшылықты дүрліктірген оқиғалар</h2>
+    <p class="cases-intro">Бұл шабуылдар әлемдік қауіпсіздік жүйесін түбегейлі өзгертті</p>
+    
+    <div class="historical-grid">
+      <!-- Lazarus Group -->
+      <div class="historical-card lazarus">
+        <div class="historical-image">
+          <img src="https://securitymedia.org/upload/iblock/81d/vbp07o4ophmdrnhnmyggoi0is1qwp4io.jpg" 
+               alt="Lazarus Group хакерлері">
+          <div class="historical-badge critical">Ең қауіпті топ</div>
+        </div>
+        <div class="historical-content">
+          <div class="historical-header">
+            <span class="historical-icon">🇰🇵</span>
+            <span class="historical-year">2009 - қазіргі уақыт</span>
+          </div>
+          <h3>Lazarus Group: Солтүстік Кореяның киберармиясы</h3>
+          <p><strong>Lazarus Group</strong> - Солтүстік Корея үкіметіне байланысты хакерлік топ. Олар <strong>ByBit ($1.5 млрд)</strong>, <strong>Sony Pictures (2014)</strong>, <strong>WannaCry (2017)</strong> сияқты ірі шабуылдарға жауапты.</p>
+          <div class="historical-conclusion">
+            <span class="conclusion-icon">⚠️</span>
+            <span class="conclusion-text">Қорытынды: Мемлекеттік деңгейдегі кибершабуылдар ең қауіпті!</span>
+          </div>
+          <div class="historical-tags">
+            <span class="tag nation">Мемлекеттік хакерлер</span>
+            <span class="tag financial">Қаржылық шабуыл</span>
+          </div>
+          <div class="historical-stats">
+            <div class="stat-item">
+              <span class="stat-value">$3+ млрд</span>
+              <span class="stat-label">Жалпы ұрлық</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">16+ жыл</span>
+              <span class="stat-label">Әрекет ету уақыты</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Петя вирусы -->
+      <div class="historical-card petya">
+        <div class="historical-image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMNZj_fSrPiLf46JFyfB_N6kuXiSZTMcVAmQ&s" 
+               alt="Петя вирусы">
+          <div class="historical-badge ransomware">Ransomware</div>
+        </div>
+        <div class="historical-content">
+          <div class="historical-header">
+            <span class="historical-icon">🦠</span>
+            <span class="historical-year">2017 ж. маусым</span>
+          </div>
+          <h3>Петя (NotPetya) вирусы: $10 миллиард шығын</h3>
+          <p><strong>NotPetya</strong> вирусы әлемнің <strong>65 еліндегі</strong> 12 мыңнан астам компьютерді жұқтырды. Жалпы әлемдік шығын <strong>$10 миллиардтан асты</strong>.</p>
+          <div class="historical-conclusion">
+            <span class="conclusion-icon">⚠️</span>
+            <span class="conclusion-text">Қорытынды: Деректеріңіздің резервтік көшірмесін жасап тұрыңыз!</span>
+          </div>
+          <div class="historical-tags">
+            <span class="tag ransomware">Ransomware</span>
+            <span class="tag global">Жаһандық</span>
+          </div>
+          <div class="historical-stats">
+            <div class="stat-item">
+              <span class="stat-value">65</span>
+              <span class="stat-label">Ел</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">$10 млрд</span>
+              <span class="stat-label">Жалпы шығын</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stuxnet -->
+      <div class="historical-card stuxnet">
+        <div class="historical-image">
+          <img src="https://s.yimg.com/ny/api/res/1.2/KH89q_vE4oL6zDXNkQY1Og--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NDY7Y2Y9d2VicA--/https://s.yimg.com/os/creatr-uploaded-images/2019-08/1bef9bd0-cb54-11e9-afbb-41ba524c604d" 
+               alt="Stuxnet">
+          <div class="historical-badge cyberwar">Киберсоғыс</div>
+        </div>
+        <div class="historical-content">
+          <div class="historical-header">
+            <span class="historical-icon">☢️</span>
+            <span class="historical-year">2010 ж. маусым</span>
+          </div>
+          <h3>Stuxnet: Әлемдегі бірінші киберқару</h3>
+          <p><strong>Stuxnet</strong> - тарихтағы ең күрделі кибершабуыл. Вирус <strong>Иранның ядролық бағдарламасын</strong> баяулату үшін жасалған.</p>
+          <div class="historical-conclusion">
+            <span class="conclusion-icon">⚠️</span>
+            <span class="conclusion-text">Қорытынды: Кибершабуылдар өнеркәсіптік жүйелерді де жоя алады!</span>
+          </div>
+          <div class="historical-tags">
+            <span class="tag cyberwar">Киберсоғыс</span>
+            <span class="tag industry">Өнеркәсіп</span>
+          </div>
+          <div class="historical-stats">
+            <div class="stat-item">
+              <span class="stat-value">1,000+</span>
+              <span class="stat-label">Центрифуга</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Қауіп түрлері -->
+  <h2 class="section-subtitle">🔐 Ең көп таралған кибершабуылдар</h2>
+  
+  <div class="threats-grid">
+    <div class="threat-card">
+      <div class="threat-icon">🎣</div>
+      <div class="threat-info">
+        <h3>Фишинг шабуылдары</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 36%"></div>
+        </div>
+        <span class="threat-percentage">36%</span>
+      </div>
+    </div>
+
+    <div class="threat-card">
+      <div class="threat-icon">💰</div>
+      <div class="threat-info">
+        <h3>Ransomware (шифрлаушы вирустар)</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 24%"></div>
+        </div>
+        <span class="threat-percentage">24%</span>
+      </div>
+    </div>
+
+    <div class="threat-card">
+      <div class="threat-icon">🆔</div>
+      <div class="threat-info">
+        <h3>Жеке деректердің ұрлануы</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 19%"></div>
+        </div>
+        <span class="threat-percentage">19%</span>
+      </div>
+    </div>
+
+    <div class="threat-card">
+      <div class="threat-icon">🌊</div>
+      <div class="threat-info">
+        <h3>DDoS шабуылдары</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 12%"></div>
+        </div>
+        <span class="threat-percentage">12%</span>
+      </div>
+    </div>
+
+    <div class="threat-card">
+      <div class="threat-icon">⚠️</div>
+      <div class="threat-info">
+        <h3>Басқа да қауіптер</h3>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 9%"></div>
+        </div>
+        <span class="threat-percentage">9%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Қорытынды блок -->
+  <div class="conclusion-block">
+    <div class="conclusion-icon">💡</div>
+    <div class="conclusion-text">
+      <h3>Не істеу керек?</h3>
+      <p>Кибершабуылдардың 93% адам факторынан болады. Білім беру және дұрыс құралдарды қолдану шабуылдардың 70% дейін азайта алады.</p>
+      <button class="btn-primary" routerLink="/courses">🎓 Оқыту курстарын бастау</button>
+    </div>
+  </div>
+</div>
